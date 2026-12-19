@@ -342,6 +342,12 @@
 
 .art h1 {
 	padding: 0 0 26px;
+	font-size: 1em;
+	font-family: Arial;
+	top: 5px;
+	text-align: center;
+	position: relative;
+	margin: 0;
 }
 
 .art-thumbs {
