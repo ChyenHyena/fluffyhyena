@@ -18,7 +18,7 @@
 
 .home-main {
     display: grid;
-	  background: #b9a1b0 url("/images/mine/pixels/pinkstarsky.gif") fixed repeat;
+	  background: #b9a1b0 url("/assets/images/mine/pixels/pinkstarsky.gif") fixed repeat;
     grid-template-columns: 27% 825px auto;
     grid-template-rows: 250px 50px auto 50px;
 	  grid-gap: 40px 0;
@@ -65,42 +65,42 @@ ul.sidenav {
   background-image: 
   
   /*Corners*/
-  url(/images/etc/assets/corner-tl.gif),
-  url(/images/etc/assets/corner-tr.gif),
-  url(/images/etc/assets/corner-br.gif),
-  url(/images/etc/assets/corner-bl.gif),
+  url(/assets/images/etc/assets/corner-tl.gif),
+  url(/assets/images/etc/assets/corner-tr.gif),
+  url(/assets/images/etc/assets/corner-br.gif),
+  url(/assets/images/etc/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Laterals*/
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif), 
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif),
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif), 
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif),
   /*Lateral Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Menu*/
-  url(/images/etc/assets/menu.gif), 
-  url(/images/etc/assets/menu_2.gif), 
+  url(/assets/images/etc/assets/menu.gif), 
+  url(/assets/images/etc/assets/menu_2.gif), 
   /*Buttons*/
-  url(/images/etc/assets/button-1.gif), 
-  url(/images/etc/assets/button-2.gif), 
+  url(/assets/images/etc/assets/button-1.gif), 
+  url(/assets/images/etc/assets/button-2.gif), 
   /*Titlebar*/
-  url(/images/etc/assets/titlebar.gif),
+  url(/assets/images/etc/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/images/etc/assets/titlebar-cyan.gif),
+  url(/assets/images/etc/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/images/etc/assets/arrow-l.gif),
-  url(/images/etc/assets/arrow-r.gif),
+  url(/assets/images/etc/assets/arrow-l.gif),
+  url(/assets/images/etc/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/images/etc/assets/scrollbar.gif),
+  url(/assets/images/etc/assets/scrollbar.gif),
   /*Background*/
-  url(/images/mine/pixels/spacecloudsbg.gif);
+  url(/assets/images/mine/pixels/spacecloudsbg.gif);
   
   background-repeat:
   
@@ -252,7 +252,7 @@ ul.sidenav li a:hover:not(.active) {
 	line-height: 150px;
 	max-width: 90px;
 	padding: 10px 20px 10px 20px;
-	background: #866c89 url("/images/mine/pixels/spacecloudsbg.gif") fixed repeat;
+	background: #866c89 url("/assets/images/mine/pixels/spacecloudsbg.gif") fixed repeat;
 	border: 3px solid rgb(255, 255, 230);
 	box-shadow: 6px 6px rgb(255,113,206), -6px -6px rgb(1,205,254), 6px 6px 3px rgb(255,113,206), -6px -6px 3px rgb(1,205,254);
 	border-radius: 30px;	
@@ -267,7 +267,7 @@ ul.sidenav li a:hover:not(.active) {
 	line-height: 200px;
 	max-width: 150px;
 	padding: 10px 20px 10px 20px;
-	background: #866c89 url("/images/mine/pixels/spacecloudsbg.gif") fixed repeat;
+	background: #866c89 url("/assets/images/mine/pixels/spacecloudsbg.gif") fixed repeat;
 	border: 3px solid rgb(255, 255, 230);
 	box-shadow: 6px 6px rgb(255,113,206), -6px -6px rgb(1,205,254), 6px 6px 3px rgb(255,113,206), -6px -6px 3px rgb(1,205,254);
 	border-radius: 30px;	
@@ -287,7 +287,7 @@ body {
 	align-self: center;
 	justify-self: center;
 	padding: 50px 70px 50px 70px;
-	background: #866c89 url("/images/mine/pixels/spacecloudsbg.gif") fixed repeat;
+	background: #866c89 url("/assets/images/mine/pixels/spacecloudsbg.gif") fixed repeat;
 	border: 3px solid rgb(255, 255, 230);
 	box-shadow: 6px 6px rgb(255,113,206), -6px -6px rgb(1,205,254), 6px 6px 3px rgb(255,113,206), -6px -6px 3px rgb(1,205,254);
 	border-radius: 30px;
@@ -445,40 +445,40 @@ h3:focus, h3:hover {
   background-image: 
   
   /*Corners*/
-  url(/images/etc/assets/corner-tl.gif),
-  url(/images/etc/assets/corner-tr.gif),
-  url(/images/etc/assets/corner-br.gif),
-  url(/images/etc/assets/corner-bl.gif),
+  url(/assets/images/etc/assets/corner-tl.gif),
+  url(/assets/images/etc/assets/corner-tr.gif),
+  url(/assets/images/etc/assets/corner-br.gif),
+  url(/assets/images/etc/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Laterals*/
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif), 
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif),
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif), 
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif),
   /*Lateral Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Menu*/
-  url(/images/etc/assets/menu.gif), 
-  url(/images/etc/assets/menu_2.gif), 
+  url(/assets/images/etc/assets/menu.gif), 
+  url(/assets/images/etc/assets/menu_2.gif), 
   /*Buttons*/
-  url(/images/etc/assets/button-1.gif), 
-  url(/images/etc/assets/button-2.gif), 
+  url(/assets/images/etc/assets/button-1.gif), 
+  url(/assets/images/etc/assets/button-2.gif), 
   /*Titlebar*/
-  url(/images/etc/assets/titlebar.gif),
+  url(/assets/images/etc/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/images/etc/assets/titlebar-cyan.gif),
+  url(/assets/images/etc/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/images/etc/assets/arrow-l.gif),
-  url(/images/etc/assets/arrow-r.gif),
+  url(/assets/images/etc/assets/arrow-l.gif),
+  url(/assets/images/etc/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/images/etc/assets/scrollbar.gif);
+  url(/assets/images/etc/assets/scrollbar.gif);
   
   background-repeat:
   

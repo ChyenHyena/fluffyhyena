@@ -9,7 +9,7 @@
 	margin: 0 auto;
 	font-size: 0.85em;
 	display: block;
-	background: #ffe9d9 url("/images/mine/pixels/blog.gif") fixed repeat;
+	background: #ffe9d9 url("/assets/images/mine/pixels/blog.gif") fixed repeat;
 	font-family: Arial;
     display: grid;
 	justify-content: stretch;
@@ -31,40 +31,40 @@
   background-image: 
   
   /*Corners*/
-  url(/images/etc/assets/corner-tl.gif),
-  url(/images/etc/assets/corner-tr.gif),
-  url(/images/etc/assets/corner-br.gif),
-  url(/images/etc/assets/corner-bl.gif),
+  url(/assets/images/etc/assets/corner-tl.gif),
+  url(/assets/images/etc/assets/corner-tr.gif),
+  url(/assets/images/etc/assets/corner-br.gif),
+  url(/assets/images/etc/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Laterals*/
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif), 
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif),
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif), 
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif),
   /*Lateral Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Menu*/
-  url(/images/etc/assets/menu.gif), 
-  url(/images/etc/assets/menu_2.gif), 
+  url(/assets/images/etc/assets/menu.gif), 
+  url(/assets/images/etc/assets/menu_2.gif), 
   /*Buttons*/
-  url(/images/etc/assets/button-1.gif), 
-  url(/images/etc/assets/button-2.gif), 
+  url(/assets/images/etc/assets/button-1.gif), 
+  url(/assets/images/etc/assets/button-2.gif), 
   /*Titlebar*/
-  url(/images/etc/assets/titlebar.gif),
+  url(/assets/images/etc/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/images/etc/assets/titlebar-cyan.gif),
+  url(/assets/images/etc/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/images/etc/assets/arrow-l.gif),
-  url(/images/etc/assets/arrow-r.gif),
+  url(/assets/images/etc/assets/arrow-l.gif),
+  url(/assets/images/etc/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/images/etc/assets/scrollbar.gif);
+  url(/assets/images/etc/assets/scrollbar.gif);
   
   background-repeat:
   
@@ -159,40 +159,40 @@
   background-image: 
   
   /*Corners*/
-  url(/images/etc/assets/corner-tl.gif),
-  url(/images/etc/assets/corner-tr.gif),
-  url(/images/etc/assets/corner-br.gif),
-  url(/images/etc/assets/corner-bl.gif),
+  url(/assets/images/etc/assets/corner-tl.gif),
+  url(/assets/images/etc/assets/corner-tr.gif),
+  url(/assets/images/etc/assets/corner-br.gif),
+  url(/assets/images/etc/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Laterals*/
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif), 
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif),
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif), 
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif),
   /*Lateral Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Menu*/
-  url(/images/etc/assets/menu.gif), 
-  url(/images/etc/assets/menu_2.gif), 
+  url(/assets/images/etc/assets/menu.gif), 
+  url(/assets/images/etc/assets/menu_2.gif), 
   /*Buttons*/
-  url(/images/etc/assets/button-1.gif), 
-  url(/images/etc/assets/button-2.gif), 
+  url(/assets/images/etc/assets/button-1.gif), 
+  url(/assets/images/etc/assets/button-2.gif), 
   /*Titlebar*/
-  url(/images/etc/assets/titlebar.gif),
+  url(/assets/images/etc/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/images/etc/assets/titlebar-cyan.gif),
+  url(/assets/images/etc/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/images/etc/assets/arrow-l.gif),
-  url(/images/etc/assets/arrow-r.gif),
+  url(/assets/images/etc/assets/arrow-l.gif),
+  url(/assets/images/etc/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/images/etc/assets/scrollbar.gif);
+  url(/assets/images/etc/assets/scrollbar.gif);
   
   background-repeat:
   
@@ -391,7 +391,7 @@
 }
 
 .blog dt::before {
-	content: url(/images/etc/assets/separator_link.gif) " ";
+	content: url(/assets/images/etc/assets/separator_link.gif) " ";
 }
 
 .blog dd {
@@ -400,7 +400,7 @@
 }
 
 .blog dd::before {
-	content: url(/images/etc/assets/separator.gif) " ";
+	content: url(/assets/images/etc/assets/separator.gif) " ";
 }
 
 .blog .credits > a {
@@ -486,40 +486,40 @@
   background-image: 
   
   /*Corners*/
-  url(/images/etc/assets/corner-tl.gif),
-  url(/images/etc/assets/corner-tr.gif),
-  url(/images/etc/assets/corner-br.gif),
-  url(/images/etc/assets/corner-bl.gif),
+  url(/assets/images/etc/assets/corner-tl.gif),
+  url(/assets/images/etc/assets/corner-tr.gif),
+  url(/assets/images/etc/assets/corner-br.gif),
+  url(/assets/images/etc/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Laterals*/
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif), 
-  url(/images/etc/assets/border-x.gif), 
-  url(/images/etc/assets/border-y.gif),
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif), 
+  url(/assets/images/etc/assets/border-x.gif), 
+  url(/assets/images/etc/assets/border-y.gif),
   /*Lateral Color*/
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
-  url(/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
+  url(/assets/images/etc/assets/pink-border.gif),
   /*Menu*/
-  url(/images/etc/assets/menu.gif), 
-  url(/images/etc/assets/menu_2.gif), 
+  url(/assets/images/etc/assets/menu.gif), 
+  url(/assets/images/etc/assets/menu_2.gif), 
   /*Buttons*/
-  url(/images/etc/assets/button-1.gif), 
-  url(/images/etc/assets/button-2.gif), 
+  url(/assets/images/etc/assets/button-1.gif), 
+  url(/assets/images/etc/assets/button-2.gif), 
   /*Titlebar*/
-  url(/images/etc/assets/titlebar.gif),
+  url(/assets/images/etc/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/images/etc/assets/titlebar-cyan.gif),
+  url(/assets/images/etc/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/images/etc/assets/arrow-l.gif),
-  url(/images/etc/assets/arrow-r.gif),
+  url(/assets/images/etc/assets/arrow-l.gif),
+  url(/assets/images/etc/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/images/etc/assets/scrollbar.gif);
+  url(/assets/images/etc/assets/scrollbar.gif);
   
   background-repeat:
   

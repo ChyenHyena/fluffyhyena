@@ -36,7 +36,7 @@
 
 .art-bg {
 	background: #FEDDCB fixed;
-	background-image: url("/images/mine/pixels/cityscape.gif");
+	background-image: url("/assets/images/mine/pixels/cityscape.gif");
 	background-repeat: repeat-x;
 	background-position: bottom;
 	width: 100%;
@@ -82,40 +82,40 @@
 	background: white border-box;
 	background-image: 
 	/*Corners*/
-	  url(/images/etc/assets/corner-tl.gif),
-	  url(/images/etc/assets/corner-tr.gif),
-	  url(/images/etc/assets/corner-br.gif),
-	  url(/images/etc/assets/corner-bl.gif),
+	  url(/assets/images/etc/assets/corner-tl.gif),
+	  url(/assets/images/etc/assets/corner-tr.gif),
+	  url(/assets/images/etc/assets/corner-br.gif),
+	  url(/assets/images/etc/assets/corner-bl.gif),
 	  /*Corner Color*/
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
 	  /*Laterals*/
-	  url(/images/etc/assets/border-x.gif), 
-	  url(/images/etc/assets/border-y.gif), 
-	  url(/images/etc/assets/border-x.gif), 
-	  url(/images/etc/assets/border-y.gif),
+	  url(/assets/images/etc/assets/border-x.gif), 
+	  url(/assets/images/etc/assets/border-y.gif), 
+	  url(/assets/images/etc/assets/border-x.gif), 
+	  url(/assets/images/etc/assets/border-y.gif),
 	  /*Lateral Color*/
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
 	  /*Menu*/
-	  url(/images/etc/assets/menu.gif), 
-	  url(/images/etc/assets/menu_2.gif), 
+	  url(/assets/images/etc/assets/menu.gif), 
+	  url(/assets/images/etc/assets/menu_2.gif), 
 	  /*Buttons*/
-	  url(/images/etc/assets/button-1.gif), 
-	  url(/images/etc/assets/button-2.gif), 
+	  url(/assets/images/etc/assets/button-1.gif), 
+	  url(/assets/images/etc/assets/button-2.gif), 
 	  /*Titlebar*/
-	  url(/images/etc/assets/titlebar.gif),
+	  url(/assets/images/etc/assets/titlebar.gif),
 	  /*Titlebar Color*/
-	  url(/images/etc/assets/titlebar-grey.gif),
+	  url(/assets/images/etc/assets/titlebar-grey.gif),
 	  /*Scroll Arrows*/
-	  url(/images/etc/assets/arrow-l.gif),
-	  url(/images/etc/assets/arrow-r.gif),
+	  url(/assets/images/etc/assets/arrow-l.gif),
+	  url(/assets/images/etc/assets/arrow-r.gif),
 	  /*Scrollbar*/
-	  url(/images/etc/assets/scrollbar.gif);
+	  url(/assets/images/etc/assets/scrollbar.gif);
 	  
 	  background-repeat:
 	  
@@ -214,40 +214,40 @@
 	background: white border-box;
 	background-image: 
 	/*Corners*/
-	  url(/images/etc/assets/corner-tl.gif),
-	  url(/images/etc/assets/corner-tr.gif),
-	  url(/images/etc/assets/corner-br.gif),
-	  url(/images/etc/assets/corner-bl.gif),
+	  url(/assets/images/etc/assets/corner-tl.gif),
+	  url(/assets/images/etc/assets/corner-tr.gif),
+	  url(/assets/images/etc/assets/corner-br.gif),
+	  url(/assets/images/etc/assets/corner-bl.gif),
 	  /*Corner Color*/
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
 	  /*Laterals*/
-	  url(/images/etc/assets/border-x.gif), 
-	  url(/images/etc/assets/border-y.gif), 
-	  url(/images/etc/assets/border-x.gif), 
-	  url(/images/etc/assets/border-y.gif),
+	  url(/assets/images/etc/assets/border-x.gif), 
+	  url(/assets/images/etc/assets/border-y.gif), 
+	  url(/assets/images/etc/assets/border-x.gif), 
+	  url(/assets/images/etc/assets/border-y.gif),
 	  /*Lateral Color*/
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
 	  /*Menu*/
-	  url(/images/etc/assets/menu.gif), 
-	  url(/images/etc/assets/menu_2.gif), 
+	  url(/assets/images/etc/assets/menu.gif), 
+	  url(/assets/images/etc/assets/menu_2.gif), 
 	  /*Buttons*/
-	  url(/images/etc/assets/button-1.gif), 
-	  url(/images/etc/assets/button-2.gif), 
+	  url(/assets/images/etc/assets/button-1.gif), 
+	  url(/assets/images/etc/assets/button-2.gif), 
 	  /*Titlebar*/
-	  url(/images/etc/assets/titlebar.gif),
+	  url(/assets/images/etc/assets/titlebar.gif),
 	  /*Titlebar Color*/
-	  url(/images/etc/assets/titlebar-grey.gif),
+	  url(/assets/images/etc/assets/titlebar-grey.gif),
 	  /*Scroll Arrows*/
-	  url(/images/etc/assets/arrow-l.gif),
-	  url(/images/etc/assets/arrow-r.gif),
+	  url(/assets/images/etc/assets/arrow-l.gif),
+	  url(/assets/images/etc/assets/arrow-r.gif),
 	  /*Scrollbar*/
-	  url(/images/etc/assets/scrollbar.gif);
+	  url(/assets/images/etc/assets/scrollbar.gif);
 	  
 	  background-repeat:
 	  
@@ -354,40 +354,40 @@
 	background: white border-box;
 	background-image: 
 	/*Corners*/
-	  url(/images/etc/assets/corner-tl.gif),
-	  url(/images/etc/assets/corner-tr.gif),
-	  url(/images/etc/assets/corner-br.gif),
-	  url(/images/etc/assets/corner-bl.gif),
+	  url(/assets/images/etc/assets/corner-tl.gif),
+	  url(/assets/images/etc/assets/corner-tr.gif),
+	  url(/assets/images/etc/assets/corner-br.gif),
+	  url(/assets/images/etc/assets/corner-bl.gif),
 	  /*Corner Color*/
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
 	  /*Laterals*/
-	  url(/images/etc/assets/border-x.gif), 
-	  url(/images/etc/assets/border-y.gif), 
-	  url(/images/etc/assets/border-x.gif), 
-	  url(/images/etc/assets/border-y.gif),
+	  url(/assets/images/etc/assets/border-x.gif), 
+	  url(/assets/images/etc/assets/border-y.gif), 
+	  url(/assets/images/etc/assets/border-x.gif), 
+	  url(/assets/images/etc/assets/border-y.gif),
 	  /*Lateral Color*/
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
-	  url(/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/assets/images/etc/assets/grey-border.gif),
 	  /*Menu*/
-	  url(/images/etc/assets/menu.gif), 
-	  url(/images/etc/assets/menu_2.gif), 
+	  url(/assets/images/etc/assets/menu.gif), 
+	  url(/assets/images/etc/assets/menu_2.gif), 
 	  /*Buttons*/
-	  url(/images/etc/assets/button-1.gif), 
-	  url(/images/etc/assets/button-2.gif), 
+	  url(/assets/images/etc/assets/button-1.gif), 
+	  url(/assets/images/etc/assets/button-2.gif), 
 	  /*Titlebar*/
-	  url(/images/etc/assets/titlebar.gif),
+	  url(/assets/images/etc/assets/titlebar.gif),
 	  /*Titlebar Color*/
-	  url(/images/etc/assets/titlebar-grey.gif),
+	  url(/assets/images/etc/assets/titlebar-grey.gif),
 	  /*Scroll Arrows*/
-	  url(/images/etc/assets/arrow-l.gif),
-	  url(/images/etc/assets/arrow-r.gif),
+	  url(/assets/images/etc/assets/arrow-l.gif),
+	  url(/assets/images/etc/assets/arrow-r.gif),
 	  /*Scrollbar*/
-	  url(/images/etc/assets/scrollbar.gif);
+	  url(/assets/images/etc/assets/scrollbar.gif);
 	  
 	  background-repeat:
 	  
@@ -516,7 +516,7 @@
 }
 
 .art dt::before {
-	content: url(/images/etc/assets/separator_link.gif) " ";
+	content: url(/assets/images/etc/assets/separator_link.gif) " ";
 }
 
 .art dd {
@@ -525,7 +525,7 @@
 }
 
 .art dd::before {
-	content: url(/images/etc/assets/separator.gif) " ";
+	content: url(/assets/images/etc/assets/separator.gif) " ";
 }
 
 .thumbs {
