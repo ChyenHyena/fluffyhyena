@@ -1,6 +1,6 @@
 @font-face{
     font-family: "Amiga 4 Ever";
-    src: url('/storage/fonts/Amiga4Ever/amiga4ever pro.ttf');
+    src: url('/assets/assets/fonts/Amiga4Ever/amiga4ever pro.ttf');
 	}
 	
 	@keyframes blink { 50% { border-color: #000000; }  }
