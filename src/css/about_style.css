@@ -15,7 +15,7 @@
 	"info title docs"
 	"menu main docs" 
 	". footer ." ;
-	background: #fcf7b2 url("/src/images/pixels/mepattern.gif") fixed repeat;
+	background: #fcf7b2 url("/src/images/art/pixels/mepattern.gif") fixed repeat;
 }
 
 .about header {

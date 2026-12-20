@@ -18,7 +18,7 @@
     display: grid;
 	font-size: 0.85em;
 	font-family: 'Arial';
-	background: #b9a1b0 url("/src/images/pixels/pinkstarsky.gif") fixed repeat;
+	background: #b9a1b0 url("/src/images/art/pixels/pinkstarsky.gif") fixed repeat;
     grid-template-columns: auto 400px auto;
     grid-template-rows: 20vh 250px 250px 30px;
     grid-template-areas: 
@@ -105,7 +105,7 @@
 }
 
 .welcome article {
-  background: #866c89 url("/src/images/pixels/spacecloudsbg.gif") fixed repeat;
+  background: #866c89 url("/src/images/art/pixels/spacecloudsbg.gif") fixed repeat;
   text-align: center;
   border: 3px solid rgb(255, 255, 230);
   box-shadow: 6px 6px rgb(255,113,206), -6px -6px rgb(1,205,254), 6px 6px 3px rgb(255,113,206), -6px -6px 3px rgb(1,205,254);
