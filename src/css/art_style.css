@@ -1,11 +1,11 @@
 @font-face{
     font-family: "Lazer 84";
-    src: url('/assets/fonts/LAZER 84/Lazer84.ttf');
+    src: url('/public/fonts/LAZER 84/Lazer84.ttf');
 }
 
 @font-face{
     font-family: "Press Start 2P";
-    src: url('/assets/fonts/Press Start 2P/PressStart2P.ttf');
+    src: url('/public/fonts/Press Start 2P/PressStart2P.ttf');
 }
 
 /*----------------------------------------------------------------------*/
@@ -36,7 +36,7 @@
 
 .art-bg {
 	background: #FEDDCB fixed;
-	background-image: url("/assets/images/mine/pixels/cityscape.gif");
+	background-image: url("/src/images/pixels/cityscape.gif");
 	background-repeat: repeat-x;
 	background-position: bottom;
 	width: 100%;
@@ -82,40 +82,40 @@
 	background: white border-box;
 	background-image: 
 	/*Corners*/
-	  url(/assets/images/etc/assets/corner-tl.gif),
-	  url(/assets/images/etc/assets/corner-tr.gif),
-	  url(/assets/images/etc/assets/corner-br.gif),
-	  url(/assets/images/etc/assets/corner-bl.gif),
+	  url(/src/assets/assets/corner-tl.gif),
+	  url(/src/assets/assets/corner-tr.gif),
+	  url(/src/assets/assets/corner-br.gif),
+	  url(/src/assets/assets/corner-bl.gif),
 	  /*Corner Color*/
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
 	  /*Laterals*/
-	  url(/assets/images/etc/assets/border-x.gif), 
-	  url(/assets/images/etc/assets/border-y.gif), 
-	  url(/assets/images/etc/assets/border-x.gif), 
-	  url(/assets/images/etc/assets/border-y.gif),
+	  url(/src/assets/assets/border-x.gif), 
+	  url(/src/assets/assets/border-y.gif), 
+	  url(/src/assets/assets/border-x.gif), 
+	  url(/src/assets/assets/border-y.gif),
 	  /*Lateral Color*/
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
 	  /*Menu*/
-	  url(/assets/images/etc/assets/menu.gif), 
-	  url(/assets/images/etc/assets/menu_2.gif), 
+	  url(/src/assets/assets/menu.gif), 
+	  url(/src/assets/assets/menu_2.gif), 
 	  /*Buttons*/
-	  url(/assets/images/etc/assets/button-1.gif), 
-	  url(/assets/images/etc/assets/button-2.gif), 
+	  url(/src/assets/assets/button-1.gif), 
+	  url(/src/assets/assets/button-2.gif), 
 	  /*Titlebar*/
-	  url(/assets/images/etc/assets/titlebar.gif),
+	  url(/src/assets/assets/titlebar.gif),
 	  /*Titlebar Color*/
-	  url(/assets/images/etc/assets/titlebar-grey.gif),
+	  url(/src/assets/assets/titlebar-grey.gif),
 	  /*Scroll Arrows*/
-	  url(/assets/images/etc/assets/arrow-l.gif),
-	  url(/assets/images/etc/assets/arrow-r.gif),
+	  url(/src/assets/assets/arrow-l.gif),
+	  url(/src/assets/assets/arrow-r.gif),
 	  /*Scrollbar*/
-	  url(/assets/images/etc/assets/scrollbar.gif);
+	  url(/src/assets/assets/scrollbar.gif);
 	  
 	  background-repeat:
 	  
@@ -214,40 +214,40 @@
 	background: white border-box;
 	background-image: 
 	/*Corners*/
-	  url(/assets/images/etc/assets/corner-tl.gif),
-	  url(/assets/images/etc/assets/corner-tr.gif),
-	  url(/assets/images/etc/assets/corner-br.gif),
-	  url(/assets/images/etc/assets/corner-bl.gif),
+	  url(/src/assets/assets/corner-tl.gif),
+	  url(/src/assets/assets/corner-tr.gif),
+	  url(/src/assets/assets/corner-br.gif),
+	  url(/src/assets/assets/corner-bl.gif),
 	  /*Corner Color*/
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
 	  /*Laterals*/
-	  url(/assets/images/etc/assets/border-x.gif), 
-	  url(/assets/images/etc/assets/border-y.gif), 
-	  url(/assets/images/etc/assets/border-x.gif), 
-	  url(/assets/images/etc/assets/border-y.gif),
+	  url(/src/assets/assets/border-x.gif), 
+	  url(/src/assets/assets/border-y.gif), 
+	  url(/src/assets/assets/border-x.gif), 
+	  url(/src/assets/assets/border-y.gif),
 	  /*Lateral Color*/
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
 	  /*Menu*/
-	  url(/assets/images/etc/assets/menu.gif), 
-	  url(/assets/images/etc/assets/menu_2.gif), 
+	  url(/src/assets/assets/menu.gif), 
+	  url(/src/assets/assets/menu_2.gif), 
 	  /*Buttons*/
-	  url(/assets/images/etc/assets/button-1.gif), 
-	  url(/assets/images/etc/assets/button-2.gif), 
+	  url(/src/assets/assets/button-1.gif), 
+	  url(/src/assets/assets/button-2.gif), 
 	  /*Titlebar*/
-	  url(/assets/images/etc/assets/titlebar.gif),
+	  url(/src/assets/assets/titlebar.gif),
 	  /*Titlebar Color*/
-	  url(/assets/images/etc/assets/titlebar-grey.gif),
+	  url(/src/assets/assets/titlebar-grey.gif),
 	  /*Scroll Arrows*/
-	  url(/assets/images/etc/assets/arrow-l.gif),
-	  url(/assets/images/etc/assets/arrow-r.gif),
+	  url(/src/assets/assets/arrow-l.gif),
+	  url(/src/assets/assets/arrow-r.gif),
 	  /*Scrollbar*/
-	  url(/assets/images/etc/assets/scrollbar.gif);
+	  url(/src/assets/assets/scrollbar.gif);
 	  
 	  background-repeat:
 	  
@@ -360,40 +360,40 @@
 	background: white border-box;
 	background-image: 
 	/*Corners*/
-	  url(/assets/images/etc/assets/corner-tl.gif),
-	  url(/assets/images/etc/assets/corner-tr.gif),
-	  url(/assets/images/etc/assets/corner-br.gif),
-	  url(/assets/images/etc/assets/corner-bl.gif),
+	  url(/src/assets/assets/corner-tl.gif),
+	  url(/src/assets/assets/corner-tr.gif),
+	  url(/src/assets/assets/corner-br.gif),
+	  url(/src/assets/assets/corner-bl.gif),
 	  /*Corner Color*/
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
 	  /*Laterals*/
-	  url(/assets/images/etc/assets/border-x.gif), 
-	  url(/assets/images/etc/assets/border-y.gif), 
-	  url(/assets/images/etc/assets/border-x.gif), 
-	  url(/assets/images/etc/assets/border-y.gif),
+	  url(/src/assets/assets/border-x.gif), 
+	  url(/src/assets/assets/border-y.gif), 
+	  url(/src/assets/assets/border-x.gif), 
+	  url(/src/assets/assets/border-y.gif),
 	  /*Lateral Color*/
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
-	  url(/assets/images/etc/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
+	  url(/src/assets/assets/grey-border.gif),
 	  /*Menu*/
-	  url(/assets/images/etc/assets/menu.gif), 
-	  url(/assets/images/etc/assets/menu_2.gif), 
+	  url(/src/assets/assets/menu.gif), 
+	  url(/src/assets/assets/menu_2.gif), 
 	  /*Buttons*/
-	  url(/assets/images/etc/assets/button-1.gif), 
-	  url(/assets/images/etc/assets/button-2.gif), 
+	  url(/src/assets/assets/button-1.gif), 
+	  url(/src/assets/assets/button-2.gif), 
 	  /*Titlebar*/
-	  url(/assets/images/etc/assets/titlebar.gif),
+	  url(/src/assets/assets/titlebar.gif),
 	  /*Titlebar Color*/
-	  url(/assets/images/etc/assets/titlebar-grey.gif),
+	  url(/src/assets/assets/titlebar-grey.gif),
 	  /*Scroll Arrows*/
-	  url(/assets/images/etc/assets/arrow-l.gif),
-	  url(/assets/images/etc/assets/arrow-r.gif),
+	  url(/src/assets/assets/arrow-l.gif),
+	  url(/src/assets/assets/arrow-r.gif),
 	  /*Scrollbar*/
-	  url(/assets/images/etc/assets/scrollbar.gif);
+	  url(/src/assets/assets/scrollbar.gif);
 	  
 	  background-repeat:
 	  
@@ -522,7 +522,7 @@
 }
 
 .art dt::before {
-	content: url(/assets/images/etc/assets/separator_link.gif) " ";
+	content: url(/src/assets/assets/separator_link.gif) " ";
 }
 
 .art dd {
@@ -531,7 +531,7 @@
 }
 
 .art dd::before {
-	content: url(/assets/images/etc/assets/separator.gif) " ";
+	content: url(/src/assets/assets/separator.gif) " ";
 }
 
 .thumbs {

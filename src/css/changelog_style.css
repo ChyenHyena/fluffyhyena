@@ -1,10 +1,10 @@
 @font-face{
     font-family: "Press Start 2P";
-    src: url('/assets/fonts/Press Start 2P/PressStart2P.ttf');
+    src: url('/public/fonts/Press Start 2P/PressStart2P.ttf');
 }
 	
 	body#main {
-	background: #ff7daa url("/assets/images/etc/big_bg/shadowruncity.gif") repeat-x fixed left bottom;
+	background: #ff7daa url("/src/assets/big_bg/shadowruncity.gif") repeat-x fixed left bottom;
 	}
 	
 	h1 {
