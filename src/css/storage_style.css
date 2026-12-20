@@ -46,40 +46,40 @@
   background-image: 
   
   /*Corners*/
-  url(/src/assets/assets/corner-tl.gif),
-  url(/src/assets/assets/corner-tr.gif),
-  url(/src/assets/assets/corner-br.gif),
-  url(/src/assets/assets/corner-bl.gif),
+  url(/src/images/other/assets/corner-tl.gif),
+  url(/src/images/other/assets/corner-tr.gif),
+  url(/src/images/other/assets/corner-br.gif),
+  url(/src/images/other/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
   /*Laterals*/
-  url(/src/assets/assets/border-x.gif), 
-  url(/src/assets/assets/border-y.gif), 
-  url(/src/assets/assets/border-x.gif), 
-  url(/src/assets/assets/border-y.gif),
+  url(/src/images/other/assets/border-x.gif), 
+  url(/src/images/other/assets/border-y.gif), 
+  url(/src/images/other/assets/border-x.gif), 
+  url(/src/images/other/assets/border-y.gif),
   /*Lateral Color*/
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
   /*Menu*/
-  url(/src/assets/assets/menu.gif), 
-  url(/src/assets/assets/menu_2.gif), 
+  url(/src/images/other/assets/menu.gif), 
+  url(/src/images/other/assets/menu_2.gif), 
   /*Buttons*/
-  url(/src/assets/assets/button-1.gif), 
-  url(/src/assets/assets/button-2.gif), 
+  url(/src/images/other/assets/button-1.gif), 
+  url(/src/images/other/assets/button-2.gif), 
   /*Titlebar*/
-  url(/src/assets/assets/titlebar.gif),
+  url(/src/images/other/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/src/assets/assets/titlebar-cyan.gif),
+  url(/src/images/other/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/src/assets/assets/arrow-l.gif),
-  url(/src/assets/assets/arrow-r.gif),
+  url(/src/images/other/assets/arrow-l.gif),
+  url(/src/images/other/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/src/assets/assets/scrollbar.gif);
+  url(/src/images/other/assets/scrollbar.gif);
   
   background-repeat:
   
@@ -174,40 +174,40 @@
   background-image: 
   
   /*Corners*/
-  url(/src/assets/assets/corner-tl.gif),
-  url(/src/assets/assets/corner-tr.gif),
-  url(/src/assets/assets/corner-br.gif),
-  url(/src/assets/assets/corner-bl.gif),
+  url(/src/images/other/assets/corner-tl.gif),
+  url(/src/images/other/assets/corner-tr.gif),
+  url(/src/images/other/assets/corner-br.gif),
+  url(/src/images/other/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
   /*Laterals*/
-  url(/src/assets/assets/border-x.gif), 
-  url(/src/assets/assets/border-y.gif), 
-  url(/src/assets/assets/border-x.gif), 
-  url(/src/assets/assets/border-y.gif),
+  url(/src/images/other/assets/border-x.gif), 
+  url(/src/images/other/assets/border-y.gif), 
+  url(/src/images/other/assets/border-x.gif), 
+  url(/src/images/other/assets/border-y.gif),
   /*Lateral Color*/
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
   /*Menu*/
-  url(/src/assets/assets/menu.gif), 
-  url(/src/assets/assets/menu_2.gif), 
+  url(/src/images/other/assets/menu.gif), 
+  url(/src/images/other/assets/menu_2.gif), 
   /*Buttons*/
-  url(/src/assets/assets/button-1.gif), 
-  url(/src/assets/assets/button-2.gif), 
+  url(/src/images/other/assets/button-1.gif), 
+  url(/src/images/other/assets/button-2.gif), 
   /*Titlebar*/
-  url(/src/assets/assets/titlebar.gif),
+  url(/src/images/other/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/src/assets/assets/titlebar-cyan.gif),
+  url(/src/images/other/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/src/assets/assets/arrow-l.gif),
-  url(/src/assets/assets/arrow-r.gif),
+  url(/src/images/other/assets/arrow-l.gif),
+  url(/src/images/other/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/src/assets/assets/scrollbar.gif);
+  url(/src/images/other/assets/scrollbar.gif);
   
   background-repeat:
   
@@ -416,7 +416,7 @@
 }
 
 .storage dt::before {
-	content: url(/src/assets/assets/separator_link.gif) " ";
+	content: url(/src/images/other/assets/separator_link.gif) " ";
 }
 
 .storage dd {
@@ -425,7 +425,7 @@
 }
 
 .storage dd::before {
-	content: url(/src/assets/assets/separator.gif) " ";
+	content: url(/src/images/other/assets/separator.gif) " ";
 }
 
 .storage .credits > a {
@@ -511,40 +511,40 @@
   background-image: 
   
   /*Corners*/
-  url(/src/assets/assets/corner-tl.gif),
-  url(/src/assets/assets/corner-tr.gif),
-  url(/src/assets/assets/corner-br.gif),
-  url(/src/assets/assets/corner-bl.gif),
+  url(/src/images/other/assets/corner-tl.gif),
+  url(/src/images/other/assets/corner-tr.gif),
+  url(/src/images/other/assets/corner-br.gif),
+  url(/src/images/other/assets/corner-bl.gif),
   /*Corner Color*/
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
   /*Laterals*/
-  url(/src/assets/assets/border-x.gif), 
-  url(/src/assets/assets/border-y.gif), 
-  url(/src/assets/assets/border-x.gif), 
-  url(/src/assets/assets/border-y.gif),
+  url(/src/images/other/assets/border-x.gif), 
+  url(/src/images/other/assets/border-y.gif), 
+  url(/src/images/other/assets/border-x.gif), 
+  url(/src/images/other/assets/border-y.gif),
   /*Lateral Color*/
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
-  url(/src/assets/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
+  url(/src/images/other/assets/pink-border.gif),
   /*Menu*/
-  url(/src/assets/assets/menu.gif), 
-  url(/src/assets/assets/menu_2.gif), 
+  url(/src/images/other/assets/menu.gif), 
+  url(/src/images/other/assets/menu_2.gif), 
   /*Buttons*/
-  url(/src/assets/assets/button-1.gif), 
-  url(/src/assets/assets/button-2.gif), 
+  url(/src/images/other/assets/button-1.gif), 
+  url(/src/images/other/assets/button-2.gif), 
   /*Titlebar*/
-  url(/src/assets/assets/titlebar.gif),
+  url(/src/images/other/assets/titlebar.gif),
   /*Titlebar Color*/
-  url(/src/assets/assets/titlebar-cyan.gif),
+  url(/src/images/other/assets/titlebar-cyan.gif),
   /*Scroll Arrows*/
-  url(/src/assets/assets/arrow-l.gif),
-  url(/src/assets/assets/arrow-r.gif),
+  url(/src/images/other/assets/arrow-l.gif),
+  url(/src/images/other/assets/arrow-r.gif),
   /*Scrollbar*/
-  url(/src/assets/assets/scrollbar.gif);
+  url(/src/images/other/assets/scrollbar.gif);
   
   background-repeat:
   
@@ -641,7 +641,7 @@
 }
 
 .list-flex dd:first-child::before {
-	content: url(/src/assets/assets/separator_link.gif) " ";
+	content: url(/src/images/other/assets/separator_link.gif) " ";
 }
 
 #lists .sub-window {
