@@ -278,8 +278,8 @@ ul.sidenav li a:hover:not(.active) {
 
 body {
 	margin: 0 auto;
-	font-size: 0.85em;
-	font-family: 'Arial';
+	font-size: var(--font-size);
+	font-family: var(--font-family);
 }
 
 .main-window {

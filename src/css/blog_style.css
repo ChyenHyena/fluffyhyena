@@ -16,7 +16,7 @@
 .blog {
 	color: black;
 	margin: 0 auto;
-	font-size: 0.85em;
+	font-size: var(--font-size);
 	display: block;
 	background: #ffe9d9 url("/src/images/art/pixels/blog.gif") fixed repeat;
 	font-family: Arial;

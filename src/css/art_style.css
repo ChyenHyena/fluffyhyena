@@ -19,7 +19,7 @@
 	margin: 0 auto;
 	width: 100vw;
 	height: 100vh;
-	font-size: 0.85em;
+	font-size: var(--font-size);
 	background: #FEDDCB;
 	font-family: Arial;
     display: grid;

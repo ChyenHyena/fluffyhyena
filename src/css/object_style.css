@@ -31,7 +31,7 @@
 	h3 {
 	font-family: 'Press Start 2P';
 	color: rgb(34, 11, 56);
-	font-size: 0.85em;
+	font-size: var(--font-size);
 	}
 	
 	li, p {

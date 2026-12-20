@@ -8,6 +8,55 @@
     src: url('/public/fonts/Press Start 2P/PressStart2P.ttf');
 }
 
+:root {
+	--bs-breakpoint-xs: 0px;
+  	--bs-breakpoint-sm: 576px;
+  	--bs-breakpoint-md: 768px;
+  	--bs-breakpoint-lg: 992px;
+  	--bs-breakpoint-xl: 1200px;
+  	--bs-breakpoint-xxl: 1400px;
+
+	--background-tile: #b9a1b0 url("/src/images/art/pixels/pinkstarsky.gif") fixed repeat;
+
+	--article-tile: #866c89 url("/src/images/art/pixels/spacecloudsbg.gif") fixed repeat;
+	--article-border: 3px solid rgb(255, 255, 230);
+	--article-box-shadow: 6px 6px rgb(255,113,206), -6px -6px rgb(1,205,254), 6px 6px 3px rgb(255,113,206), -6px -6px 3px rgb(1,205,254);
+
+	--title-font-family: 'Lazer 84';
+	--title-font-size: 500%;
+	--title-color: rgb(255,113,206);
+	--title-text-shadow: -2px -2px rgb(255, 255, 225), 
+	4px 4px rgb(34, 11, 56), 
+	7px 7px rgb(1,205,254);
+	--title-box-shadow: 0 2px rgb(255, 255, 225), 
+	0 4px rgb(255,113,206), 
+	0 6px rgb(34, 11, 56),
+	0 8px rgb(1,205,254);
+
+	--title-focus-color: rgb(255, 204, 224);
+	--title-focus-text-shadow: -2px -2px rgb(255, 255, 230), 
+	4px 4px rgb(255, 77, 148), 
+	7px 7px rgb(0, 77, 230);
+	--title-focus-box-shadow: 0 2px rgb(255, 255, 230), 
+	0 4px rgb(255, 204, 224),
+	0 6px rgb(255, 77, 148), 
+	0 8px rgb(0, 77, 230);
+
+	--body-font-family: Arial;
+	--body-font-size: 0.85em;
+	--body-color: white;
+	--body-text-shadow: -1px -1px 10px rgba(48, 29, 48, 0.4), 1px 1px rgb(48, 29, 48);
+
+	--body-link-color: #00ffff;
+	--body-link-shadow: -1px -1px 10px rgba(48, 29, 48, 0.4), 1px 1px #5c0819;
+	--body-link-hover-color: #ffecdb;
+	--body-link-hover-shadow: -1px -1px 10px rgba(48, 29, 48, 0.4), 1px 1px rgb(48, 29, 48);
+
+	--credits-color: rgb(34, 11, 56);
+	--credits-font-size: 0.78em;
+
+}
+
 /*----------------------------------------------------------------------*/
 
 /* |||||WELCOME||||| */
@@ -16,9 +65,9 @@
 
 .welcome {
     display: grid;
-	font-size: 0.85em;
-	font-family: 'Arial';
-	background: #b9a1b0 url("/src/images/art/pixels/pinkstarsky.gif") fixed repeat;
+	font-size: var(--body-font-size);
+	font-family: var(--body-font-family);
+	background: var(--background-tile);
     grid-template-columns: auto 400px auto;
     grid-template-rows: 20vh 250px 250px 30px;
     grid-template-areas: 
@@ -76,7 +125,7 @@
 	margin: 10px;
 }
 
-.welcome-image {
+.welcome-mascot {
 	grid-area: image;
 	justify-self: start;
 	align-self: center;
@@ -88,11 +137,11 @@
 	justify-self: center;
 	align-self: end;
 	text-align: center;
-	color: rgb(34, 11, 56);
+	color: var(--credits-color);
 	display: inline-block;
 	padding:  0;
 	font-weight: bold;
-	font-size: 0.78em;
+	font-size: var(--credits-font-size);
 }
 
 /*Welcome Body*/
@@ -101,14 +150,14 @@
 	margin: 0 auto;
 	display: block;
 	font-family: Arial;
-	font-size: 0.85em;
+	font-size: var(--body-font-size);
 }
 
 .welcome article {
-  background: #866c89 url("/src/images/art/pixels/spacecloudsbg.gif") fixed repeat;
+  background: var(--article-tile);
   text-align: center;
-  border: 3px solid rgb(255, 255, 230);
-  box-shadow: 6px 6px rgb(255,113,206), -6px -6px rgb(1,205,254), 6px 6px 3px rgb(255,113,206), -6px -6px 3px rgb(1,205,254);
+  border: var(--article-border);
+  box-shadow: var(--article-box-shadow);
   border-radius: 30px;
 }
 
@@ -121,43 +170,33 @@
 
 .welcome main {
 	padding: 0 0 4% 13%;
-	font-family: Arial;
+	font-family: var(--body-font-family);
 }
 
 .welcome h1 {
-	font-family: 'Lazer 84';
-	color: rgb(255,113,206);
-	font-size: 500%;
+	font-family: var(--title-font-family);
+	color: var(--title-color);
+	font-size: var(--title-font-size);
 	padding: 1% 0 1% 0.5%;
 	text-align: center;
-	text-shadow: -2px -2px rgb(255, 255, 225), 
-	4px 4px rgb(34, 11, 56), 
-	7px 7px rgb(1,205,254);
-	box-shadow: 0 2px rgb(255, 255, 225), 
-	0 4px rgb(255,113,206), 
-	0 6px rgb(34, 11, 56),
-	0 8px rgb(1,205,254);
+	text-shadow: var(--title-text-shadow);
+	box-shadow: var(--title-box-shadow);
 	display:inline-block;
 	margin: auto;
 }
 
 .welcome h1:hover, .welcome h1:focus {
-	color: rgb(255, 204, 224);
-	text-shadow: -2px -2px rgb(255, 255, 230), 
-	4px 4px rgb(255, 77, 148), 
-	7px 7px rgb(0, 77, 230);
-	box-shadow: 0 2px rgb(255, 255, 230), 
-	0 4px rgb(255, 204, 224),
-	0 6px rgb(255, 77, 148), 
-	0 8px rgb(0, 77, 230);
+	color: var(--title-focus-color);
+	text-shadow: var(--title-focus-text-shadow);
+	box-shadow: var(--title-focus-box-shadow);
 }
 
 
 
 .welcome p { 
 	text-align: center;
-	color: white;
-	text-shadow: -1px -1px 10px rgba(48, 29, 48, 0.4), 1px 1px rgb(48, 29, 48);
+	color: var(--body-color);
+	text-shadow: var(--body-text-shadow);
 	display: inline-block;
 	padding:  0;
 	font-weight: normal;
@@ -166,14 +205,14 @@
 .welcome a {
 	text-decoration: none;
 	font-weight: inherit;
-	color: #00ffff;
-	text-shadow: -1px -1px 10px rgba(48, 29, 48, 0.4), 1px 1px #5c0819;
+	color: var(--body-link-color);
+	text-shadow: var(--body-link-shadow);
 	
 }
 
 .welcome a:hover, .welcome a:focus{
-	color: #ffecdb;
-	text-shadow: -1px -1px 10px rgba(48, 29, 48, 0.4), 1px 1px rgb(48, 29, 48);
+	color: var(--body-link-hover-color);
+	text-shadow: var(--body-link-hover-color);
 	outline: none;
 }
 
@@ -181,12 +220,6 @@
 .welcome img {
 	max-width: initial;
 }
-
-
-
-
-
-
 
 
 /*----------------------------------------------------------------------*/
@@ -231,5 +264,64 @@ img {
 	height: auto;
 }
 
+/*----------------------------------------------------------------------*/
 
+/*RESPONSIVE*/
+
+
+@media (min-width: 1400) {
+
+	.welcome-mascot {
+		display: none;
+	} 
+
+}
+
+@media (max-width: 1400) {
+
+	.welcome-mascot {
+		display: none;
+	} 
+
+}
+
+@media (max-width: 1200px) {
+
+	.welcome {
+		display: grid;
+		font-size: var(--body-font-size);
+		font-family: var(--body-font-family);
+		background: var(--background-tile);
+		grid-template-columns: auto 400px auto;
+		grid-template-rows: 20vh 250px 250px 30px;
+		grid-template-areas: 
+		"space space space" 
+		"changelog main image" 
+		"webring main image" 
+		". footer .";
+		font-size: initial;
+	}
+
+}
+
+@media (max-width: 992px) {
+
+	
+
+}
+
+@media (max-width: 768px) {
+
+	.welcome-mascot {
+		display: none;
+	} 
+
+}
+@media (max-width: 576px) {
+
+	.welcome-mascot {
+		display: none;
+	} 
+
+}
 

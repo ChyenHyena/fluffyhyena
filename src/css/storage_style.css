@@ -17,7 +17,7 @@
 .storage {
 	color: black;
 	margin: 0 auto;
-	font-size: 0.85em;
+	font-size: var(--font-size);
 	display: block;
 	background: #cbf5ff url("/src/images/art/pixels/floppybg.gif") fixed repeat;
 	font-family: Arial;
